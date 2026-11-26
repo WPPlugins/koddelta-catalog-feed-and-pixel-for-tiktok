@@ -1,0 +1,259 @@
+# Koddelta Catalog Feed and Pixel for TikTok 0.1.0 - tr_TR
+msgid ""
+msgstr ""
+"Project-Id-Version: Koddelta Catalog Feed and Pixel for TikTok 0.1.0\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Domain: koddelta-catalog-feed-and-pixel-for-tiktok\n"
+
+#: koddelta-catalog-feed-and-pixel-for-tiktok.php:47
+msgid "Koddelta Catalog Feed and Pixel for TikTok needs WooCommerce to be active."
+msgstr "Koddelta Catalog Feed and Pixel for TikTok için WooCommerce'in etkin olması gerekir."
+
+#: koddelta-catalog-feed-and-pixel-for-tiktok.php:83
+msgid "Settings"
+msgstr "Ayarlar"
+
+#: includes/class-kdtt-feed-diagnostics.php:23
+msgid "Not published"
+msgstr "Yayında değil"
+
+#: includes/class-kdtt-feed-diagnostics.php:24
+msgid "Hidden from the catalog"
+msgstr "Katalogdan gizli"
+
+#: includes/class-kdtt-feed-diagnostics.php:25
+msgid "Excluded by a rule"
+msgstr "Bir kural nedeniyle hariç"
+
+#: includes/class-kdtt-feed-diagnostics.php:26
+msgid "Variable product without variations"
+msgstr "Varyasyonu olmayan değişken ürün"
+
+#: includes/class-kdtt-feed-diagnostics.php:27
+msgid "Out of stock (excluded)"
+msgstr "Stokta yok (hariç)"
+
+#: includes/class-kdtt-feed-diagnostics.php:28
+msgid "No price"
+msgstr "Fiyat yok"
+
+#: includes/class-kdtt-feed-diagnostics.php:29
+msgid "No image"
+msgstr "Görsel yok"
+
+#: includes/class-kdtt-feed-diagnostics.php:30
+msgid "Image is not .jpg or .png (TikTok needs one of them)"
+msgstr "Görsel .jpg ya da .png değil (TikTok ikisinden birini ister)"
+
+#: includes/class-kdtt-feed-diagnostics.php:31
+msgid "No product link"
+msgstr "Ürün bağlantısı yok"
+
+#: includes/class-kdtt-feed-diagnostics.php:32
+msgid "No brand"
+msgstr "Marka yok"
+
+#: includes/class-kdtt-pro__premium_only.php:123
+msgid "Exclude categories"
+msgstr "Kategorileri hariç tut"
+
+#: includes/class-kdtt-settings.php:106
+msgid "TikTok Catalog & Pixel"
+msgstr "TikTok Katalog ve Pixel"
+
+#: includes/class-kdtt-settings.php:106
+msgid "TikTok"
+msgstr "TikTok"
+
+#: includes/class-kdtt-settings.php:117 includes/class-kdtt-promo.php:51
+msgid "You do not have permission to do this."
+msgstr "Bunu yapmaya yetkiniz yok."
+
+#: includes/class-kdtt-settings.php:192
+msgid "Feed generation started. It runs in the background; refresh in a minute."
+msgstr "Feed oluşturma başladı. Arka planda çalışır; bir dakika sonra yenileyin."
+
+#: includes/class-kdtt-settings.php:193
+msgid "New feed URL created. Update it in TikTok Catalog Manager."
+msgstr "Yeni feed adresi oluşturuldu. TikTok Catalog Manager'da güncelleyin."
+
+#: includes/class-kdtt-settings.php:194
+msgid "TikTok accepted the test event. Check Events Manager > Test events."
+msgstr "TikTok test olayını kabul etti. Events Manager > Test events'e bakın."
+
+#: includes/class-kdtt-settings.php:195
+msgid "TikTok did not accept the test event. See the event log below."
+msgstr "TikTok test olayını kabul etmedi. Aşağıdaki olay günlüğüne bakın."
+
+#: includes/class-kdtt-settings.php:218
+msgid "TikTok Catalog Feed & Pixel"
+msgstr "TikTok Katalog Feed'i ve Pixel"
+
+#: includes/class-kdtt-settings.php:219
+msgid "Not affiliated with or endorsed by TikTok. No account connection needed: paste your Pixel ID and give TikTok the feed URL."
+msgstr "TikTok ile bağlantısı ya da onayı yoktur. Hesap bağlamak gerekmez: Pixel ID'nizi yapıştırın, feed adresini TikTok'a verin."
+
+#: includes/class-kdtt-settings.php:226
+msgid "Pixel"
+msgstr "Pixel"
+
+#: includes/class-kdtt-settings.php:229
+msgid "Pixel ID"
+msgstr "Pixel ID"
+
+#: includes/class-kdtt-settings.php:230
+msgid "TikTok Ads Manager > Events > Web events > your pixel. Leave empty to disable the pixel."
+msgstr "TikTok Ads Manager > Events > Web events > pixeliniz. Pixel'i kapatmak için boş bırakın."
+
+#: includes/class-kdtt-settings.php:234
+msgid "Events API (server side)"
+msgstr "Events API (sunucu taraflı)"
+
+#: includes/class-kdtt-settings.php:237
+msgid "Send Purchase from the server"
+msgstr "Purchase olayını sunucudan gönder"
+
+#: includes/class-kdtt-settings.php:238
+msgid "Enable. Needs the Pixel ID and an access token. Sent once per paid order, de-duplicated with the pixel by event_id; only after the visitor consented."
+msgstr "Etkinleştir. Pixel ID ve bir erişim belirteci gerekir. Ödenen her sipariş için bir kez gönderilir, event_id ile pixel'le tekilleştirilir; yalnızca ziyaretçi onay verdikten sonra."
+
+#: includes/class-kdtt-settings.php:241
+msgid "Access token"
+msgstr "Erişim belirteci"
+
+#: includes/class-kdtt-settings.php:243
+msgid "Saved (hidden). Type to replace."
+msgstr "Kaydedildi (gizli). Değiştirmek için yazın."
+
+#: includes/class-kdtt-settings.php:245
+msgid "Remove saved token"
+msgstr "Kayıtlı belirteci kaldır"
+
+#: includes/class-kdtt-settings.php:247
+msgid "Events Manager > your pixel > Settings > Events API > Generate access token."
+msgstr "Events Manager > pixeliniz > Settings > Events API > Generate access token."
+
+#: includes/class-kdtt-settings.php:251
+msgid "Test event code"
+msgstr "Test olay kodu"
+
+#: includes/class-kdtt-settings.php:252
+msgid "Optional. While set, events go to the Test events tab. Clear it for live traffic."
+msgstr "İsteğe bağlı. Doluyken olaylar Test events sekmesine gider. Canlı trafik için temizleyin."
+
+#: includes/class-kdtt-settings.php:256
+msgid "Catalog feed"
+msgstr "Katalog feed'i"
+
+#: includes/class-kdtt-settings.php:259
+msgid "Generate the feed"
+msgstr "Feed'i oluştur"
+
+#: includes/class-kdtt-settings.php:260
+msgid "Enable"
+msgstr "Etkinleştir"
+
+#: includes/class-kdtt-settings.php:261
+msgid "Daily"
+msgstr "Günlük"
+
+#: includes/class-kdtt-settings.php:261
+msgid "Hourly"
+msgstr "Saatlik"
+
+#: includes/class-kdtt-settings.php:264
+msgid "Out-of-stock products"
+msgstr "Stokta olmayan ürünler"
+
+#: includes/class-kdtt-settings.php:265
+msgid "Include them (marked \"out of stock\")"
+msgstr "Dahil et (\"stokta yok\" olarak işaretlenir)"
+
+#: includes/class-kdtt-settings.php:268
+msgid "Brand"
+msgstr "Marka"
+
+#: includes/class-kdtt-settings.php:271
+msgid "Automatic (Brands taxonomy, then \"brand\" attribute)"
+msgstr "Otomatik (Markalar taksonomisi, sonra \"brand\" özniteliği)"
+
+#: includes/class-kdtt-settings.php:272
+msgid "WooCommerce Brands taxonomy"
+msgstr "WooCommerce Markalar taksonomisi"
+
+#: includes/class-kdtt-settings.php:273
+msgid "Product attribute \"brand\""
+msgstr "\"brand\" ürün özniteliği"
+
+#: includes/class-kdtt-settings.php:275
+msgid "Fallback brand (default: site name)"
+msgstr "Yedek marka (varsayılan: site adı)"
+
+#: includes/class-kdtt-settings.php:285
+msgid "Feed status"
+msgstr "Feed durumu"
+
+#: includes/class-kdtt-settings.php:287
+msgid "Feed URL (paste into TikTok Catalog Manager > Data feed):"
+msgstr "Feed adresi (TikTok Catalog Manager > Data feed alanına yapıştırın):"
+
+#: includes/class-kdtt-settings.php:294
+#, php-format
+msgid "%1$d rows written in %2$s s on %3$s."
+msgstr "%3$s tarihinde %2$s sn'de %1$d satır yazıldı."
+
+#: includes/class-kdtt-settings.php:298
+msgid "Skipped products (fix these so TikTok accepts them):"
+msgstr "Atlanan ürünler (TikTok kabul etsin diye bunları düzeltin):"
+
+#: includes/class-kdtt-settings.php:306
+msgid "No feed generated yet."
+msgstr "Henüz feed oluşturulmadı."
+
+#: includes/class-kdtt-settings.php:311
+msgid "Generate now"
+msgstr "Şimdi oluştur"
+
+#: includes/class-kdtt-settings.php:316
+msgid "New feed URL"
+msgstr "Yeni feed adresi"
+
+#: includes/class-kdtt-settings.php:321
+msgid "Send test event"
+msgstr "Test olayı gönder"
+
+#: includes/class-kdtt-settings.php:324
+msgid "Events API log (last 20)"
+msgstr "Events API günlüğü (son 20)"
+
+#: includes/class-kdtt-settings.php:326
+msgid "Time"
+msgstr "Zaman"
+
+#: includes/class-kdtt-settings.php:326
+msgid "Event"
+msgstr "Olay"
+
+#: includes/class-kdtt-settings.php:326
+msgid "Result"
+msgstr "Sonuç"
+
+#: includes/class-kdtt-settings.php:332
+msgid "Nothing sent yet."
+msgstr "Henüz bir şey gönderilmedi."
+
+#: includes/class-kdtt-promo.php:34
+msgid "Other free Koddelta plugins for WooCommerce:"
+msgstr "Diğer ücretsiz Koddelta WooCommerce eklentileri:"
+
+#: includes/class-kdtt-promo.php:35
+msgid "see them on WordPress.org"
+msgstr "WordPress.org'da görün"
+
+#: includes/class-kdtt-promo.php:36
+msgid "Hide this"
+msgstr "Bunu gizle"

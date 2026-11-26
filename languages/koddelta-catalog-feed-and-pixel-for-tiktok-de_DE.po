@@ -1,0 +1,259 @@
+# Koddelta Catalog Feed and Pixel for TikTok 0.1.0 - de_DE
+msgid ""
+msgstr ""
+"Project-Id-Version: Koddelta Catalog Feed and Pixel for TikTok 0.1.0\n"
+"Language: de_DE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: koddelta-catalog-feed-and-pixel-for-tiktok\n"
+
+#: koddelta-catalog-feed-and-pixel-for-tiktok.php:47
+msgid "Koddelta Catalog Feed and Pixel for TikTok needs WooCommerce to be active."
+msgstr "Koddelta Catalog Feed und Pixel für TikTok benötigt ein aktives WooCommerce."
+
+#: koddelta-catalog-feed-and-pixel-for-tiktok.php:83
+msgid "Settings"
+msgstr "Einstellungen"
+
+#: includes/class-kdtt-feed-diagnostics.php:23
+msgid "Not published"
+msgstr "Nicht veröffentlicht"
+
+#: includes/class-kdtt-feed-diagnostics.php:24
+msgid "Hidden from the catalog"
+msgstr "Im Katalog ausgeblendet"
+
+#: includes/class-kdtt-feed-diagnostics.php:25
+msgid "Excluded by a rule"
+msgstr "Durch eine Regel ausgeschlossen"
+
+#: includes/class-kdtt-feed-diagnostics.php:26
+msgid "Variable product without variations"
+msgstr "Variables Produkt ohne Varianten"
+
+#: includes/class-kdtt-feed-diagnostics.php:27
+msgid "Out of stock (excluded)"
+msgstr "Nicht vorrätig (ausgeschlossen)"
+
+#: includes/class-kdtt-feed-diagnostics.php:28
+msgid "No price"
+msgstr "Kein Preis"
+
+#: includes/class-kdtt-feed-diagnostics.php:29
+msgid "No image"
+msgstr "Kein Bild"
+
+#: includes/class-kdtt-feed-diagnostics.php:30
+msgid "Image is not .jpg or .png (TikTok needs one of them)"
+msgstr "Das Bild ist weder .jpg noch .png (TikTok benötigt eines dieser Formate)"
+
+#: includes/class-kdtt-feed-diagnostics.php:31
+msgid "No product link"
+msgstr "Kein Produktlink"
+
+#: includes/class-kdtt-feed-diagnostics.php:32
+msgid "No brand"
+msgstr "Keine Marke"
+
+#: includes/class-kdtt-pro__premium_only.php:123
+msgid "Exclude categories"
+msgstr "Kategorien ausschließen"
+
+#: includes/class-kdtt-settings.php:106
+msgid "TikTok Catalog & Pixel"
+msgstr "TikTok Katalog & Pixel"
+
+#: includes/class-kdtt-settings.php:106
+msgid "TikTok"
+msgstr "TikTok"
+
+#: includes/class-kdtt-settings.php:117 includes/class-kdtt-promo.php:51
+msgid "You do not have permission to do this."
+msgstr "Sie haben keine Berechtigung, dies zu tun."
+
+#: includes/class-kdtt-settings.php:192
+msgid "Feed generation started. It runs in the background; refresh in a minute."
+msgstr "Die Feed-Generierung wurde gestartet. Sie läuft im Hintergrund; aktualisieren Sie die Seite in einer Minute."
+
+#: includes/class-kdtt-settings.php:193
+msgid "New feed URL created. Update it in TikTok Catalog Manager."
+msgstr "Neue Feed-URL erstellt. Aktualisieren Sie sie im TikTok Katalog-Manager."
+
+#: includes/class-kdtt-settings.php:194
+msgid "TikTok accepted the test event. Check Events Manager > Test events."
+msgstr "TikTok hat das Test-Event akzeptiert. Sehen Sie unter Events Manager > Test-Events nach."
+
+#: includes/class-kdtt-settings.php:195
+msgid "TikTok did not accept the test event. See the event log below."
+msgstr "TikTok hat das Test-Event nicht akzeptiert. Das Ereignisprotokoll finden Sie unten."
+
+#: includes/class-kdtt-settings.php:218
+msgid "TikTok Catalog Feed & Pixel"
+msgstr "TikTok Katalog-Feed & Pixel"
+
+#: includes/class-kdtt-settings.php:219
+msgid "Not affiliated with or endorsed by TikTok. No account connection needed: paste your Pixel ID and give TikTok the feed URL."
+msgstr "Weder mit TikTok verbunden noch von TikTok unterstützt. Keine Kontoverbindung erforderlich: Fügen Sie Ihre Pixel ID ein und übergeben Sie TikTok die Feed-URL."
+
+#: includes/class-kdtt-settings.php:226
+msgid "Pixel"
+msgstr "Pixel"
+
+#: includes/class-kdtt-settings.php:229
+msgid "Pixel ID"
+msgstr "Pixel ID"
+
+#: includes/class-kdtt-settings.php:230
+msgid "TikTok Ads Manager > Events > Web events > your pixel. Leave empty to disable the pixel."
+msgstr "TikTok Ads Manager > Ereignisse > Web-Events > Ihr Pixel. Leer lassen, um den Pixel zu deaktivieren."
+
+#: includes/class-kdtt-settings.php:234
+msgid "Events API (server side)"
+msgstr "Events API (serverseitig)"
+
+#: includes/class-kdtt-settings.php:237
+msgid "Send Purchase from the server"
+msgstr "Purchase vom Server senden"
+
+#: includes/class-kdtt-settings.php:238
+msgid "Enable. Needs the Pixel ID and an access token. Sent once per paid order, de-duplicated with the pixel by event_id; only after the visitor consented."
+msgstr "Aktivieren. Erfordert die Pixel ID und ein Zugriffstoken. Wird einmal pro bezahlter Bestellung gesendet und über event_id mit dem Pixel dedupliziert; erst nachdem der Besucher zugestimmt hat."
+
+#: includes/class-kdtt-settings.php:241
+msgid "Access token"
+msgstr "Zugriffstoken"
+
+#: includes/class-kdtt-settings.php:243
+msgid "Saved (hidden). Type to replace."
+msgstr "Gespeichert (ausgeblendet). Zum Ersetzen eingeben."
+
+#: includes/class-kdtt-settings.php:245
+msgid "Remove saved token"
+msgstr "Gespeichertes Token entfernen"
+
+#: includes/class-kdtt-settings.php:247
+msgid "Events Manager > your pixel > Settings > Events API > Generate access token."
+msgstr "Events Manager > Ihr Pixel > Einstellungen > Events API > Zugriffstoken generieren."
+
+#: includes/class-kdtt-settings.php:251
+msgid "Test event code"
+msgstr "Test-Event-Code"
+
+#: includes/class-kdtt-settings.php:252
+msgid "Optional. While set, events go to the Test events tab. Clear it for live traffic."
+msgstr "Optional. Solange er gesetzt ist, werden Events im Tab Test-Events gesendet. Leeren Sie ihn für den Live-Betrieb."
+
+#: includes/class-kdtt-settings.php:256
+msgid "Catalog feed"
+msgstr "Katalog-Feed"
+
+#: includes/class-kdtt-settings.php:259
+msgid "Generate the feed"
+msgstr "Feed generieren"
+
+#: includes/class-kdtt-settings.php:260
+msgid "Enable"
+msgstr "Aktivieren"
+
+#: includes/class-kdtt-settings.php:261
+msgid "Daily"
+msgstr "Täglich"
+
+#: includes/class-kdtt-settings.php:261
+msgid "Hourly"
+msgstr "Stündlich"
+
+#: includes/class-kdtt-settings.php:264
+msgid "Out-of-stock products"
+msgstr "Nicht vorrätige Produkte"
+
+#: includes/class-kdtt-settings.php:265
+msgid "Include them (marked \"out of stock\")"
+msgstr "Einbeziehen (als \"nicht vorrätig\" markiert)"
+
+#: includes/class-kdtt-settings.php:268
+msgid "Brand"
+msgstr "Marke"
+
+#: includes/class-kdtt-settings.php:271
+msgid "Automatic (Brands taxonomy, then \"brand\" attribute)"
+msgstr "Automatisch (Brands-Taxonomie, dann Attribut \"brand\")"
+
+#: includes/class-kdtt-settings.php:272
+msgid "WooCommerce Brands taxonomy"
+msgstr "WooCommerce Brands-Taxonomie"
+
+#: includes/class-kdtt-settings.php:273
+msgid "Product attribute \"brand\""
+msgstr "Produktattribut \"brand\""
+
+#: includes/class-kdtt-settings.php:275
+msgid "Fallback brand (default: site name)"
+msgstr "Ersatzmarke (Standard: Name der Website)"
+
+#: includes/class-kdtt-settings.php:285
+msgid "Feed status"
+msgstr "Feed-Status"
+
+#: includes/class-kdtt-settings.php:287
+msgid "Feed URL (paste into TikTok Catalog Manager > Data feed):"
+msgstr "Feed-URL (im TikTok Katalog-Manager > Datenfeed einfügen):"
+
+#: includes/class-kdtt-settings.php:294
+#, php-format
+msgid "%1$d rows written in %2$s s on %3$s."
+msgstr "%1$d Zeilen in %2$s s am %3$s geschrieben."
+
+#: includes/class-kdtt-settings.php:298
+msgid "Skipped products (fix these so TikTok accepts them):"
+msgstr "Übersprungene Produkte (korrigieren Sie diese, damit TikTok sie akzeptiert):"
+
+#: includes/class-kdtt-settings.php:306
+msgid "No feed generated yet."
+msgstr "Noch kein Feed generiert."
+
+#: includes/class-kdtt-settings.php:311
+msgid "Generate now"
+msgstr "Jetzt generieren"
+
+#: includes/class-kdtt-settings.php:316
+msgid "New feed URL"
+msgstr "Neue Feed-URL"
+
+#: includes/class-kdtt-settings.php:321
+msgid "Send test event"
+msgstr "Test-Event senden"
+
+#: includes/class-kdtt-settings.php:324
+msgid "Events API log (last 20)"
+msgstr "Events API-Log (letzte 20)"
+
+#: includes/class-kdtt-settings.php:326
+msgid "Time"
+msgstr "Zeit"
+
+#: includes/class-kdtt-settings.php:326
+msgid "Event"
+msgstr "Ereignis"
+
+#: includes/class-kdtt-settings.php:326
+msgid "Result"
+msgstr "Ergebnis"
+
+#: includes/class-kdtt-settings.php:332
+msgid "Nothing sent yet."
+msgstr "Noch nichts gesendet."
+
+#: includes/class-kdtt-promo.php:34
+msgid "Other free Koddelta plugins for WooCommerce:"
+msgstr "Weitere kostenlose Plugins von Koddelta für WooCommerce:"
+
+#: includes/class-kdtt-promo.php:35
+msgid "see them on WordPress.org"
+msgstr "Auf WordPress.org ansehen"
+
+#: includes/class-kdtt-promo.php:36
+msgid "Hide this"
+msgstr "Dies ausblenden"
