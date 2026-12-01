@@ -1,15 +1,15 @@
-=== Koddelta Catalog Feed and Pixel for TikTok ===
+=== Koddelta Catalog Feed and Pixel for TikTok and WooCommerce ===
 Contributors: koddelta
 Tags: tiktok, woocommerce, product feed, tiktok pixel, tiktok shop
 Requires at least: 6.4
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
 Requires Plugins: woocommerce
-Stable tag: 0.1.0
+Stable tag: 0.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-TikTok product catalog feed, TikTok Pixel and Events API for WooCommerce. No account login to break: paste your Pixel ID, add the feed URL, done.
+WooCommerce TikTok catalog feed, TikTok Pixel and Events API. No account login to break: paste your Pixel ID, add the feed URL.
 
 == Description ==
 
@@ -35,10 +35,6 @@ The usual complaints about TikTok plugins for WooCommerce are the same: the Conn
 * Status page: feed health, last run, product count, the products TikTok would reject (with edit links), and the last Events API results.
 * A catalog product ID and the Pixel content ID are always the same value.
 * HPOS (High-Performance Order Storage) compatible. Removes all of its data when you delete it.
-
-= Free and Pro =
-
-The free version covers everything above. Pro adds server-side ViewContent, AddToCart and InitiateCheckout events, advanced matching for Purchase, category exclusion and custom labels in the feed; see the Upgrade link inside the plugin.
 
 = Not affiliated =
 
@@ -114,6 +110,9 @@ Use only one plugin for the Pixel, otherwise events are counted twice. Turn the 
 2. Feed status, feed URL and the Events API log.
 
 == Changelog ==
+
+= 0.1.1 =
+* Fix: with the block checkout, the server-side Purchase event (Events API) was never sent because the consent state was not saved on the order.
 
 = 0.1.0 =
 * First release: catalog feed, Pixel events, Events API with event ID de-duplication, consent handling.

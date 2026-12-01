@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Koddelta Catalog Feed and Pixel for TikTok
  * Description:       Lightweight TikTok catalog feed (CSV), TikTok Pixel and server-side Events API for WooCommerce. No account connection: paste your Pixel ID.
- * Version:           0.1.0
+ * Version:           0.1.1
  * Requires at least: 6.4
  * Requires PHP:      7.4
  * WC requires at least: 8.0
@@ -19,7 +19,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'KDTT_VERSION', '0.1.0' );
+define( 'KDTT_VERSION', '0.1.1' );
 define( 'KDTT_FILE', __FILE__ );
 define( 'KDTT_DIR', plugin_dir_path( __FILE__ ) );
 define( 'KDTT_URL', plugin_dir_url( __FILE__ ) );

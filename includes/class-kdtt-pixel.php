@@ -25,6 +25,8 @@ class KDTT_Pixel {
 		add_action( 'wp_enqueue_scripts', array( __CLASS__, 'enqueue' ), 20 );
 		add_action( 'woocommerce_add_to_cart', array( __CLASS__, 'on_add_to_cart' ), 10, 6 );
 		add_action( 'woocommerce_checkout_create_order', array( __CLASS__, 'store_match_keys' ), 10, 1 );
+		// Block checkout (Store API) never fires woocommerce_checkout_create_order.
+		add_action( 'woocommerce_store_api_checkout_order_processed', array( __CLASS__, 'store_block_match_keys' ), 10, 1 );
 		add_action( 'woocommerce_thankyou', array( __CLASS__, 'purchase' ), 10, 1 );
 		add_action( 'wp_enqueue_scripts', array( __CLASS__, 'thankyou_fallback' ), 30 );
 		add_action( 'wc_ajax_kdtt_atc', array( __CLASS__, 'ajax_queue' ) );
@@ -272,6 +274,17 @@ class KDTT_Pixel {
 		$order->update_meta_data( '_kdtt_ttp', $ttp );
 		$order->update_meta_data( '_kdtt_ua', $ua );
 		$order->update_meta_data( '_kdtt_ip', $ip );
+	}
+
+	/**
+	 * Same as store_match_keys() for the block checkout; the order is already saved there, so save again.
+	 *
+	 * @param object $order WC_Order.
+	 * @return void
+	 */
+	public static function store_block_match_keys( $order ) {
+		self::store_match_keys( $order );
+		$order->save();
 	}
 
 	/**
